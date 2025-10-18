@@ -3,7 +3,7 @@ import { PostService } from "./post.service";
 import { Prisma } from "@prisma/client";
 
 @Controller('posts')
-export class postController{
+export class PostController{
     constructor(private readonly postService: PostService){}
 
     @Post()
